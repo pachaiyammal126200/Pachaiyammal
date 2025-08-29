@@ -1,0 +1,161 @@
+/* Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+}
+
+/* Body */
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  line-height: 1.6;
+
+  background: #f9f9f9;
+
+  color: #333;
+
+}
+
+/* Navigation */
+
+header {
+
+  background: #333;
+
+  color: #fff;
+
+  padding: 10px 0;
+
+}
+
+nav {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  width: 80%;
+
+  margin: auto;
+
+}
+
+nav .logo {
+
+  font-size: 22px;
+
+}
+
+nav ul {
+
+  list-style: none;
+
+  display: flex;
+
+}
+
+nav ul li {
+
+  margin: 0 10px;
+
+}
+
+nav ul li a {
+
+  text-decoration: none;
+
+  color: #fff;
+
+  font-weight: bold;
+
+}
+
+nav ul li a:hover {
+
+  color: #f39c12;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 60px 20px;
+
+  text-align: center;
+
+}
+
+#home {
+
+  background: #f39c12;
+
+  color: white;
+
+  padding: 100px 20px;
+
+}
+
+#home h1 span {
+
+  color: #222;
+
+}
+
+#projects .projects {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+
+}
+
+.card {
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 8px;
+
+  width: 250px;
+
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+}
+
+.card:hover {
+
+  transform: scale(1.05);
+
+  transition: 0.3s;
+
+}
+
+/* Footer */
+
+footer {
+
+  background: #333;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 15px 0;
+
+}
